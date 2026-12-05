@@ -1,4 +1,4 @@
-name: Build & Release CodebaseMCP
+name: Build & Release Claude Desktop Coder MCP
 
 on:
   push:
@@ -59,4 +59,6 @@ jobs:
           path: release-assets
       - uses: softprops/action-gh-release@v2
         with:
-          files: release-assets/*
+          files: |
+            release-assets/**/*.exe
+            release-assets/**/*.zip

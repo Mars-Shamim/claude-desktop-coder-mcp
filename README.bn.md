@@ -1,6 +1,6 @@
-# CodebaseMCP
+# Claude Desktop Coder MCP (CodebaseMCP)
 
-আপনার পিসিতে চলা একটা লোকাল **MCP সার্ভার**। Claude, Codex, Gemini CLI, Cursor, ChatGPT (রিমোট কানেক্টরের মাধ্যমে) সহ যেকোনো MCP-সাপোর্টেড AI এতে কানেক্ট করে:
+আপনার পিসিতে চলা একটা ফ্রি, ওপেন-সোর্স লোকাল **MCP সার্ভার ও ডেস্কটপ Web IDE**। Claude Desktop (ফ্রি টায়ার / Sonnet মডেল), Claude Code, Codex, Gemini CLI, Cursor, ChatGPT (রিমোট কানেক্টরের মাধ্যমে) সহ যেকোনো MCP-সাপোর্টেড AI এতে কানেক্ট করে পেইড সাবস্ক্রিপশন ছাড়াই ঠিক Claude Code-এর মতো কাজ করতে পারে:
 
 - **পুরো কোডবেস ইনডেক্স** থেকে সার্চ করতে পারে (কনটেক্সটে সব ঢুকাতে হয় না),
 - **Claude Code / Codex-এর মতো** ফাইল পড়া, লেখা, এডিট, patch, shell কমান্ড, ব্যাকগ্রাউন্ড প্রসেস চালাতে পারে,

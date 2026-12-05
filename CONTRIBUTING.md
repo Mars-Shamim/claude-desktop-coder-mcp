@@ -1,6 +1,6 @@
-# Contributing to CodebaseMCP
+# Contributing to Claude Desktop Coder MCP
 
-Thank you for helping improve CodebaseMCP!
+Thank you for helping improve Claude Desktop Coder MCP!
 
 ## Principles
 - **Zero required runtime dependencies:** Keep `codebase_mcp.py`, `cbmcp_terminal.py`, `cbmcp_hardware.py`, and `app_launcher.py` compatible with Python 3.9+ standard library only. Any third-party library (like `pyserial`) must be strictly optional with a graceful stdlib fallback.

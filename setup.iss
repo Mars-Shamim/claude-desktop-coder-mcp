@@ -2,10 +2,10 @@
 ; Build first with: python build.py
 ; Then compile with Inno Setup: iscc setup.iss
 
-#define MyAppName "CodebaseMCP"
-#define MyAppVersion "1.0.0"
-#define MyAppPublisher "CodebaseMCP Contributors"
-#define MyAppURL "https://github.com/Mars-Shamim/codebase-mcp"
+#define MyAppName "Claude Desktop Coder MCP"
+#define MyAppVersion "1.0.1"
+#define MyAppPublisher "Mars-Shamim"
+#define MyAppURL "https://github.com/Mars-Shamim/claude-desktop-coder-mcp"
 #define MyAppExeName "CodebaseMCP.exe"
 #define MyCliExeName "codebase-mcp.exe"
 
@@ -23,7 +23,7 @@ PrivilegesRequiredOverridesAllowed=dialog
 DisableProgramGroupPage=yes
 LicenseFile=LICENSE
 OutputDir=Output
-OutputBaseFilename=CodebaseMCP-Setup-{#MyAppVersion}
+OutputBaseFilename=ClaudeDesktopCoderMCP-Setup-{#MyAppVersion}
 SetupIconFile=assets\icon.ico
 UninstallDisplayIcon={app}\{#MyAppExeName}
 Compression=lzma2

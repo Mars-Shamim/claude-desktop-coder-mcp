@@ -322,7 +322,7 @@ def main():
 
             st, _, ui_html = http_req(f"{base}/")
             R.eq("GET / serves UI", st, 200)
-            R.check("UI contains CodebaseMCP", "CodebaseMCP" in ui_html)
+            R.check("UI contains brand title", "Claude Desktop Coder MCP" in ui_html or "CodebaseMCP" in ui_html)
 
             st, _, status_page = http_req(f"{base}/status", token=tok2)
             R.eq("GET /status", st, 200)

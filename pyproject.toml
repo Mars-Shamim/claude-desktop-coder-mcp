@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "codebase-mcp"
-version = "1.0.0"
-description = "Local, zero-dependency MCP server + desktop IDE that gives any AI client Claude-Code-grade codebase search, editing, git, diagnostics, terminals, and persistent handoff memory."
+name = "claude-desktop-coder-mcp"
+version = "1.0.1"
+description = "Claude Desktop Coder MCP — Use Claude Desktop (free tier & free Sonnet models) like Claude Code with 58 local tools, SQLite FTS5 indexing, Web IDE, ConPTY terminals, and cross-AI handoff."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -16,8 +16,8 @@ serial = ["pyserial>=3.5"]
 build = ["pyinstaller>=6.0"]
 
 [project.urls]
-Homepage = "https://github.com/Mars-Shamim/codebase-mcp"
-Repository = "https://github.com/Mars-Shamim/codebase-mcp"
+Homepage = "https://github.com/Mars-Shamim/claude-desktop-coder-mcp"
+Repository = "https://github.com/Mars-Shamim/claude-desktop-coder-mcp"
 
 [project.scripts]
 codebase-mcp = "codebase_mcp:main"

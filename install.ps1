@@ -71,9 +71,9 @@ if (-not $NoDesktopShortcut) {
 # Register Windows Installed Apps (Add/Remove Programs) entry
 $RegKey = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\CodebaseMCP"
 New-Item -Path $RegKey -Force | Out-Null
-Set-ItemProperty -Path $RegKey -Name "DisplayName" -Value "CodebaseMCP"
-Set-ItemProperty -Path $RegKey -Name "DisplayVersion" -Value "1.0.0"
-Set-ItemProperty -Path $RegKey -Name "Publisher" -Value "CodebaseMCP Contributors"
+Set-ItemProperty -Path $RegKey -Name "DisplayName" -Value "Claude Desktop Coder MCP (CodebaseMCP)"
+Set-ItemProperty -Path $RegKey -Name "DisplayVersion" -Value "1.0.1"
+Set-ItemProperty -Path $RegKey -Name "Publisher" -Value "Mars-Shamim"
 Set-ItemProperty -Path $RegKey -Name "InstallLocation" -Value $InstallDir
 Set-ItemProperty -Path $RegKey -Name "DisplayIcon" -Value $IconPath
 Set-ItemProperty -Path $RegKey -Name "UninstallString" -Value "powershell.exe -ExecutionPolicy Bypass -File `"$InstallDir\uninstall.ps1`""

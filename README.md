@@ -1,6 +1,6 @@
-# CodebaseMCP
+# Claude Desktop Coder MCP
 
-**Give Claude Desktop (even free tier) and any MCP-compatible AI the full local power of Claude Code — zero paid subscriptions, zero external runtime dependencies.**
+**Turn Claude Desktop (even the free tier & free Sonnet models) into a full local Claude Code alternative — 100% free, zero paid subscriptions, zero external runtime dependencies.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](https://www.python.org/)
@@ -8,15 +8,15 @@
 [![58 Tools](https://img.shields.io/badge/Tools-58%20Built--in-4c9aff.svg)](#58-built-in-mcp-tools)
 [![Zero Dependencies](https://img.shields.io/badge/Runtime%20Deps-Standard%20Library%20Only-success.svg)](#quick-start)
 
-> **[বাংলা গাইড (Bengali Guide)](README.bn.md)** · **[Releases & Desktop Installer](https://github.com/Mars-Shamim/codebase-mcp/releases)**
+> **[বাংলা গাইড (Bengali Guide)](README.bn.md)** · **[Releases & Desktop Installer](https://github.com/Mars-Shamim/claude-desktop-coder-mcp/releases)**
 
-**CodebaseMCP** is a local, dependency-free **Model Context Protocol (MCP) server** and lightweight **Desktop Web IDE** (`codebase_ui.html`). Connect **Claude Desktop**, **Claude Code**, **Codex CLI**, **Gemini CLI**, **Cursor**, or **ChatGPT** to your local machine so any AI can search large codebases via SQLite FTS5, edit files safely with automatic undo backups, run diagnostics, execute shell & interactive ConPTY/PTY terminals, monitor embedded serial boards (ESP32/Arduino), and preserve plans, tasks, and checkpoints across AI sessions.
+**Claude Desktop Coder MCP** (CLI: `codebase-mcp`) is a local, dependency-free **Model Context Protocol (MCP) server** and lightweight **Desktop Web IDE** (`codebase_ui.html`). Connect **Claude Desktop** (free tier / Sonnet), **Claude Code**, **Codex CLI**, **Gemini CLI**, **Cursor**, or **ChatGPT** directly to your PC so any AI can search large codebases via SQLite FTS5, edit files safely with automatic undo backups, run `get_diagnostics` and tests, use git tools, launch interactive ConPTY/PTY terminals, monitor embedded serial boards (ESP32/Arduino), and preserve plans, tasks, and checkpoints across free-tier usage limits.
 
 ---
 
-## Why CodebaseMCP?
+## Why Claude Desktop Coder MCP?
 
-- **Use Claude Code workflows inside Claude Desktop (free):** Give Claude Desktop a task and let it index, search, find references, edit files, run `get_diagnostics` + tests, inspect `git_diff`, and commit locally.
+- **Free Claude Code alternative inside Claude Desktop:** Use Claude Desktop's free Sonnet/Claude tier on real local repositories—index files, find references, edit code, run `get_diagnostics` + test suites, inspect `git_diff`, and commit locally.
 - **Zero-dependency Python 3.9+ runtime:** Uses only the Python standard library — no `pip install`, no Docker, no heavy vector DBs.
 - **Persistent Cross-AI Handoff Memory:** Hit a 5-hour usage limit mid-task? Plans, task lists, pinned notes, auto-checkpoints, and file/command activity survive in SQLite (`~/.codebase_mcp/index.db`) so another AI (Claude, Codex, Gemini, or ChatGPT) resumes from the exact line where the previous one stopped.
 - **Built-in Desktop App & Live Web IDE:** File tree, syntax-highlighted editor with disk-conflict detection, live ConPTY/PTY terminal dock (`Ctrl+\``), Handoff prompt generator, Plan revisions, Task board, Activity timeline, and Notes.
@@ -42,13 +42,13 @@ Claude Desktop / Claude Code / Codex / Gemini CLI / Cursor / ChatGPT
 ## Quick Start
 
 ### Option A: Windows Desktop App (No Python Needed)
-1. Download `CodebaseMCP-Setup-1.0.0.exe` (or portable `CodebaseMCP-win32.zip`) from [**Releases**](https://github.com/Mars-Shamim/codebase-mcp/releases).
+1. Download `ClaudeDesktopCoderMCP-Setup-*.exe` (or portable `CodebaseMCP-win32.zip`) from [**Releases**](https://github.com/Mars-Shamim/claude-desktop-coder-mcp/releases).
 2. Run the installer — it installs `CodebaseMCP.exe` and `codebase-mcp.exe` to `%LOCALAPPDATA%\Programs\CodebaseMCP`, creates Start Menu & Desktop shortcuts, adds `codebase-mcp` to your `PATH`, and can auto-register **Claude Desktop**.
 
 ### Option B: Run or Install from Source (Windows / macOS / Linux)
 ```bash
-git clone https://github.com/Mars-Shamim/codebase-mcp.git
-cd codebase-mcp
+git clone https://github.com/Mars-Shamim/claude-desktop-coder-mcp.git
+cd claude-desktop-coder-mcp
 
 # 1. Verify everything works (runs 106 end-to-end checks)
 python selftest.py
@@ -103,7 +103,7 @@ On Windows, you can also double-click `install.bat` (or run `powershell -Executi
 ```bash
 pip install pyinstaller
 python build.py --zip       # creates dist/CodebaseMCP/ and dist/CodebaseMCP-win32.zip
-iscc setup.iss              # optional (Inno Setup 6): builds Output/CodebaseMCP-Setup-1.0.0.exe
+iscc setup.iss              # optional (Inno Setup 6): builds Output/ClaudeDesktopCoderMCP-Setup-1.0.1.exe
 ```
 
 ---

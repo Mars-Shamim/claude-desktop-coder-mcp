@@ -12,6 +12,7 @@ DATAS = [
     (str(ROOT / "cbmcp_terminal.py"), "."),
     (str(ROOT / "cbmcp_hardware.py"), "."),
     (str(ROOT / "README.md"), "."),
+    (str(ROOT / "README.bn.md"), "."),
 ]
 if (ROOT / "LICENSE").is_file():
     DATAS.append((str(ROOT / "LICENSE"), "."))
