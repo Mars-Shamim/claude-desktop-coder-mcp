@@ -3,7 +3,7 @@
 ; Then compile with Inno Setup: iscc setup.iss
 
 #define MyAppName "Claude Desktop Coder MCP"
-#define MyAppVersion "1.0.1"
+#define MyAppVersion "1.0.2"
 #define MyAppPublisher "Mars-Shamim"
 #define MyAppURL "https://github.com/Mars-Shamim/claude-desktop-coder-mcp"
 #define MyAppExeName "CodebaseMCP.exe"
