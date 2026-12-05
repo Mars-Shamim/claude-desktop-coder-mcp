@@ -1,0 +1,4 @@
+# Runtime requires Python 3.9+ standard library only (zero required packages).
+# Optional:
+# pyserial>=3.5     # cross-platform serial monitor enhancements
+pyinstaller>=6.0    # needed only to build standalone desktop binaries
